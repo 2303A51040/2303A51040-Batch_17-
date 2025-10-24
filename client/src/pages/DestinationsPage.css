@@ -1,0 +1,15 @@
+.destinations-page {
+  padding: 2rem;
+}
+
+.destinations-page h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.destinations-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
